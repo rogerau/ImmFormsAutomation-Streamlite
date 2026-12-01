@@ -1,0 +1,19 @@
+Hey Claude,
+I am testing out the changes. Here my list of observations:
+i) In the client intake assesment, when the user indicates its single, or another status that does not trigger 1295, then do not show the option: 
+"Is there an accompanying spouse / common-law partner who needs their own work permit or visitor visa?", 
+ii) when the client access to the link provided by the lawyer, currently some forms are showed in the forms in this application package, but when i tested a client
+with a dependent spouse, no reference to the spouse forms was provided in the forms in the application package section. Please fix that.
+iii) in the 1294 online form, work/activity history, I noticed we are requesting activity history. However, I reviewed the 1294 form and
+we only have to collect employment or work information. Please fix that and also change the tooltiup or description to "Give details of your employment for the past 10 years, including if you have held any government positions (such as civil servant, judge, police officer, mayor, member of parliament,
+hospital administrator.)". You can add an additional description that is recommended to include from oldest to most recent and the you can also include that self-employment might be included as well.  I also noticed in this section, that I previously told you that does not matter in which order the clients fills up their
+work history, in the Excel always is going to stored from oldest to newest. Similar thing when inputing the employment history in the 1294 form. Also, double check 
+the 5707 and relevant forms pick the newest employment or work title. These things we discussed before and apparently they were ignored or not implemented properly
+iv) I have also noticed in the representative signature and date fields, when filling up the from 5476, that we are asking the client to fill those fields while
+it has to be the representative. So, please take out that from the form. I have manually take it out from the spreadsheet. The form has to be handled by the client filled
+to the lawyer so he/she will sign and put a timestamp.
+v) WHen filling the spouse work permit details, i click on next and its stuck. it does not show you any mistake or missing fields. Also, the fields
+intended city or intended province are not required  only job title and a brief description of duties. Normally, when is OPEN, those two fields should way OPEN or leave iblank
+please hardcoded those for every client.  Are you inquirying for the spouse education, languages, employment history, etc? the 1295 is similar to the 1294
+but it is collecting the spouse's data. So, make sure every detail of the 1295 that cannot be projected or inputted from already filled information in the main applicant section
+is accounted in both the online form, the physical form and the spreadsheet.

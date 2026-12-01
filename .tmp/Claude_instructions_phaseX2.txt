@@ -1,0 +1,31 @@
+Observations: 
+1) imm1294: when filling the imm1294 fields i left on purspose the current country of residency section in blank to see if when submitting it 
+will show me error but it did not, just went ahead with the submission. Now, in the Excel it auto populated values without taking into account that i left 
+on purpose blank those fields in the online form, In contrast, the form did respect I left blank. In any case, this section is mandatory to be filled by the client, 
+Also, in the current mailiding address section, the provice value was imputted as BC when it should have been Lima as my residency indicated in the online form. 
+It seems auto populated from nowhere. In contrast, the form did not pick anything which is good. Those province fields only are filled if the address is Canadian 
+or American, not foreign. So its fine. 
+2) imm5476, in the section your representative's declaration, it seems it is being rendered my full name and signature in the
+ place where the signature and date of the lawyer should be. Please, make sure my signature and any date stamp is rendered or inputted in places where the 
+ representative is needed. Remember the representative will be in charge of signing that. 
+ 3) imm1294 (child) - in the children's country of residence there are not 
+ values in the FROM and TO sections. This should be filled up based on whatever is filled in the online form and save it as well in the spreadsheet. 
+ Also, previous countries of residency section as well other sections such as country or territory where the child is applying is not to be infered but asked 
+ (same logic we applied for all data required in the imm1295 for the spouse). Some sections might be infered and not worth to ask such as if the dependent
+  (child who is a minor in most cases) is married or in a common-law relatiopshion. However, what about the cases that are 18, 19 20 years old? If they are married
+   or in a common law relationship they should fill that up right? What the research document says for those cases? The language, national identity car as well as
+    US PR CARD are not to be infered based on main applicant's repose. That has to be also asked to the child. So, do a mapping what is worth to be infered and what 
+    not. Ask me if needed.
+ 4) imm5705 - spouse. Missing data for parent sections. The Spouse has to also declare their parents information and whether they come with her or not. ALso, her signature in
+ section C has to be hers and not mine. Diana Carolina Clavo Quesada
+ 5) imm5257_spouse. Same as for 1294 child, it seems many sections were infered from main applicant's response but actually some are a must to be asked to the spouse.
+ FOr instnace, we do not have data FROM/TO in the current country of residency, have you been previously married section is also needed to ask in this case for a spouse
+ .She or He might be in their second marriage, so it is important to ask them that. What about national identity section? us PR card? Also, i see we collect data
+ of the spouse address, but we do not use it and instead we are inputing the main applicant's address in the form. Also, same as the main applicant, we should also store
+ 1295 or 5257 data of the spouse as it might differ from the main applicant's data. The signature has to be the spouse full name not the main applicant's full name.
+ 6) imm5257_sch1. We are not neither asking anything of this information to the spouse nor storing this data in a spreadsheet. 
+ Final observation: I think we should separate main applicant's data in the submission tab in the Excel from the spouse information to have a better and more clear
+ way of storing the data.
+ 7) imm5476_spouse. It seems it is using the main applicant's data instead of the spouse name to fill the applicant information. In this particular case, the spouse needs also
+ to fill this form and sign it. fix the logic here.
+ 

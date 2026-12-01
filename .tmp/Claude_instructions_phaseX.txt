@@ -1,0 +1,14 @@
+Hey Claude so far we have developed an online form that enables the lawyer to choose the type of form the client has to fill based on
+some personal questions. Once the client answers, the lawyer submits and asses the answers and gets the right link to pass to the client
+for filling up. As a result, information is filled automatically on the lawyer forms as well as stored in a spread sheet.
+However, so far, the main applicant (student outside Canada) can be either a minor or an adult. In case is an adult, some of them
+will come to Canada will dependants (spouse or common law partner) and children (minors). The current application allows to have only the 
+main applicant set of forms while although we collect information on dependants, they don't get their forms filled up. So, in this phase, 
+you will reference a research file (markdown and json/format) that has all the information you need about the process for dependants and the forms we will need to generate. 
+Then, you will process to add to the current application the filling of those forms as well based on main applicant's situation. 
+Asses whether we need to add more fields for the client to fill up and/or add worksheets. 
+Disclaimers: i) Avoid creating unnecessary fields in the online form and in the spreadsheet. 
+Recall that we want to make the online form as simplest as possible avoiding duplication. 
+If already gathered information from the main applicant can be reused to fill up the dependant's forms, go ahead. 
+ii) Ask me whether you want to make a decision and you are not sure. 
+References: research\study-permit-dependents-entry-conditions-research.md, projects\ImmFormsAutomation-Streamlite\backend\app\eligibility
